@@ -4,7 +4,7 @@ import { actualizarContador, mostrarMensaje } from "./ui.js";
 export const agregarAlCarrito = (producto) => {
   const carrito = obtenerCarrito();
   carrito.push(producto);
-  guardarCarrito();
+  guardarCarrito(carrito);
   actualizarContador(carrito);
   mostrarMensaje('Agregado exitosamente al carrito ✔️');
 }
