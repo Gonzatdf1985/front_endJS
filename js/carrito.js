@@ -49,7 +49,7 @@ const renderizarCarrito = () => {
       renderizarCarrito();
     });
 
-    article.append(image, titulo, price, description, button);
+    article.append(image, titulo, price, description, btnEliminar);
     contenedor.appendChild(article);
 
   });
