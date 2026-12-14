@@ -1,38 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>carrito</title>
   <link rel="stylesheet" href="../css/normalize.css">
   <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/carrito.js" type="module"></script>
 </head>
+
 <body>
+  <!-- inicio de header -->
   <header>
     <div class="logo"><img src="" alt=""></div>
     <nav>
-      <ul>
-        <li><a href="../index.html">inicio</a></li>
-        <li><a href="./contacto.html">contacto</a></li>
-        <li><a href="./carrito.html">carrito</a></li>
+      <ul class="navbar">
+        <li class="navbar__item"><a class="navbar__link" href="../index.html">inicio</a></li>
+        <li class="navbar__item"><a class="navbar__link" href="./contacto.html">contacto</a></li>
+        <li class="navbar__item"><a class="navbar__link" href="./carrito.html">carrito</a><span id="contador-carrito"><svg
+              xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart4 svg-img"
+              viewBox="0 0 16 16">
+              <path
+                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l.5 2H5V5zM6 5v2h2V5zm3 0v2h2V5zm3 0v2h1.36l.5-2zm1.11 3H12v2h.61zM11 8H9v2h2zM8 8H6v2h2zM5 8H3.89l.5 2H5zm0 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0" />
+            </svg></span></li>
       </ul>
     </nav>
   </header>
+  <!-- inicio del main -->
   <main>
-<h1>carrito</h1>
+    <h1>carrito</h1>
+    <section id="contenedor-carrito" class="contenedor-tarjetas">
+      <!-- productos del carrito -->
+    </section>
+    <div class="acciones-carrito" id="acciones-carrito">
+      <!-- botones de eliminar y finalizar compra se agregan desde JS -->
+    </div>
+    <section id="resumen-carrito">
+      <!-- aca el resumen del carrito -->
+    </section>
+    <!-- fin del main -->
   </main>
+  <!-- inicio del footer -->
+  <!-- inicio footer-->
   <footer>
     <nav>
-      <ul>
+      <ul class="social">
         <li>
-          <img src="https://picsum.photos/id/1025/250" alt="perrito">
-          <img src="https://picsum.photos/id/1025/250" alt="perrito">
-          <img src="https://picsum.photos/id/1025/250" alt="perrito">
-          
+          <a href="https://www.instagram.com" target="_blank">
+            <svg class="svg-img" fill="#000000" viewBox="0 0 19.2 19.2" data-name="Instagram w/circle"
+              xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <path
+                  d="M13.498 6.651a1.656 1.656 0 0 0-.95-.949 2.766 2.766 0 0 0-.928-.172c-.527-.024-.685-.03-2.02-.03s-1.493.006-2.02.03a2.766 2.766 0 0 0-.929.172 1.656 1.656 0 0 0-.949.95 2.766 2.766 0 0 0-.172.928c-.024.527-.03.685-.03 2.02s.006 1.493.03 2.02a2.766 2.766 0 0 0 .172.929 1.656 1.656 0 0 0 .95.949 2.766 2.766 0 0 0 .928.172c.527.024.685.029 2.02.029s1.493-.005 2.02-.03a2.766 2.766 0 0 0 .929-.171 1.656 1.656 0 0 0 .949-.95 2.766 2.766 0 0 0 .172-.928c.024-.527.029-.685.029-2.02s-.005-1.493-.03-2.02a2.766 2.766 0 0 0-.171-.929zM9.6 12.168A2.568 2.568 0 1 1 12.168 9.6 2.568 2.568 0 0 1 9.6 12.168zm2.669-4.637a.6.6 0 1 1 .6-.6.6.6 0 0 1-.6.6zM11.267 9.6A1.667 1.667 0 1 1 9.6 7.933 1.667 1.667 0 0 1 11.267 9.6zM9.6 0a9.6 9.6 0 1 0 9.6 9.6A9.6 9.6 0 0 0 9.6 0zm4.97 11.661a3.67 3.67 0 0 1-.233 1.214 2.556 2.556 0 0 1-1.462 1.462 3.67 3.67 0 0 1-1.213.233c-.534.024-.704.03-2.062.03s-1.528-.006-2.062-.03a3.67 3.67 0 0 1-1.213-.233 2.556 2.556 0 0 1-1.462-1.462 3.67 3.67 0 0 1-.233-1.213c-.024-.534-.03-.704-.03-2.062s.006-1.528.03-2.062a3.67 3.67 0 0 1 .232-1.213 2.556 2.556 0 0 1 1.463-1.463 3.67 3.67 0 0 1 1.213-.232c.534-.024.704-.03 2.062-.03s1.528.006 2.062.03a3.67 3.67 0 0 1 1.213.232 2.556 2.556 0 0 1 1.462 1.463 3.67 3.67 0 0 1 .233 1.213c.024.534.03.704.03 2.062s-.006 1.528-.03 2.062z">
+                </path>
+              </g>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://ar.linkedin.com/" target="_blank"><svg class="svg-img" fill="#000000" version="1.1" id="Capa_1"
+              xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 97.75 97.75"
+              xml:space="preserve">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g>
+                  <path
+                    d="M48.875,0C21.882,0,0,21.882,0,48.875S21.882,97.75,48.875,97.75S97.75,75.868,97.75,48.875S75.868,0,48.875,0z M30.562,81.966h-13.74V37.758h13.74V81.966z M23.695,31.715c-4.404,0-7.969-3.57-7.969-7.968c0.001-4.394,3.565-7.964,7.969-7.964 c4.392,0,7.962,3.57,7.962,7.964C31.657,28.146,28.086,31.715,23.695,31.715z M82.023,81.966H68.294V60.467 c0-5.127-0.095-11.721-7.142-11.721c-7.146,0-8.245,5.584-8.245,11.35v21.869H39.179V37.758h13.178v6.041h0.185 c1.835-3.476,6.315-7.14,13-7.14c13.913,0,16.481,9.156,16.481,21.059V81.966z">
+                  </path>
+                </g>
+              </g>
+            </svg></a>
         </li>
   
+  
+  
       </ul>
+  
+  
+  
     </nav>
+    <small>
+      <p>&copy; 2026 Frontend-JScript. Todos los derechos reservados.</p>
+    </small>
   </footer>
+  <!-- fin footer -->
 </body>
+
 </html>
