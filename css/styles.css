@@ -33,7 +33,9 @@ img {
   height: auto;
 }
 
-h1, h2 ,h3 {
+h1,
+h2,
+h3 {
   font-family: var(--font-heading);
 }
 
@@ -56,8 +58,10 @@ body {
   column-gap: 15px;
   align-items: center;
   background-color: var(--color-acent-secondary);
+  position: fixed;
+  width: 100%;
 
-  
+
 
 }
 
@@ -67,7 +71,7 @@ body {
 
 .navbar__link {
   text-decoration: none;
-  color:var(--color-bg)
+  color: var(--color-bg)
 }
 
 .contenedor {
@@ -96,11 +100,18 @@ body {
   padding: 1rem;
 
 }
-.card .price{
-margin: 0;
+
+.card .price {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #198754;
+
+  margin-bottom: 1rem;
 }
-.card p{
-  flex-grow:1;
+
+.card p {
+  flex-grow: 1;
   color: var(--color-text);
 }
 
@@ -108,7 +119,8 @@ margin: 0;
   fill: white;
   width: 2.8rem;
 }
-.btn{
+
+.btn {
   background-color: var(--accent-color);
   color: white;
   border: none;
@@ -119,25 +131,29 @@ margin: 0;
   cursor: pointer;
   transition: all 0.3s ease;
 }
-.btn:hover{
+
+.btn:hover {
   background-color: #EA580C;
 }
-.social{
-  list-style-type:none;
+
+.social {
+  list-style-type: none;
   padding-left: 0;
-  margin-top:0;
-  margin-bottom:0;
+  margin-top: 0;
+  margin-bottom: 0;
   display: flex;
-  column-gap:.5rem;
+  column-gap: .5rem;
   justify-content: end;
 
 }
-footer{
+
+footer {
   background-color: var(--color-acent-secondary);
   text-align: center;
   padding: 1.5rem;
   color: var(--color-bg);
 }
-span{
-  color:var(--color-bg)
+
+span {
+  color: var(--color-bg)
 }
